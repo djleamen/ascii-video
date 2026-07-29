@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ASCII Video</title>
+    <style>
+        #ascii {
+            font-family: monospace;
+            white-space: pre;
+            font-size: 9px;
+            line-height: 0.95;
+        }
+    </style>
+</head>
+<body>
+    <h1>ASCII Video</h1>
+    <p>
+        <label>Video: <input id="file" type="file" accept="video/*" /></label>
+        <button id="playPause" type="button" disabled>Play</button>
+    </p>
+
+    <p>
+        <label>Width:
+            <input id="width" type="range" min="40" max="240" step="2" value="120" />
+            <output id="widthOut">120</output>
+        </label>
+        &nbsp;
+        <label>Contrast:
+            <input id="contrast" type="range" min="0.5" max="2.5" step="0.05" value="1.15" />
+            <output id="contrastOut">1.15</output>
+        </label>
+        &nbsp;
+        <label>Brightness:
+            <input id="brightness" type="range" min="-0.5" max="0.5" step="0.02" value="0" />
+            <output id="brightnessOut">0.00</output>
+        </label>
+    </p>
+
+    <p>
+        <label><input id="colour" type="checkbox" /> Colour</label>
+        &nbsp;
+        <label><input id="invert" type="checkbox" /> Invert</label>
+        &nbsp;
+        <label>Ramp:
+            <select id="ramp">
+                <option value="dense" selected>Dense (70 chars)</option>
+                <option value="standard">Standard (10 chars)</option>
+                <option value="blocks">Blocks</option>
+                <option value="minimal">Minimal</option>
+            </select>
+        </label>
+        &nbsp;
+        <button id="copyBtn" type="button" disabled>Copy frame</button>
+        <button id="saveBtn" type="button" disabled>Save frame</button>
+    </p>
+
+    <hr />
+
+    <pre id="ascii">Choose a video to begin.</pre>
+
+    <hr />
+
+    <p>
+        <span id="status">Idle.</span> &mdash; <span id="fps">&mdash;</span>
+    </p>
+
+    <!--
+        Offscreen video + canvas used for sampling frames.
+    -->
+    <video id="video" playsinline muted crossorigin="anonymous" hidden></video>
+    <canvas id="canvas" hidden></canvas>
+
+    <script src="app.js"></script>
+</body>
+</html>
