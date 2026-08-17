@@ -1,6 +1,8 @@
 # ASCII Video
 
-A single-page web app that turns any video file into live, frame-by-frame ASCII art — right in your browser. No server, no install, no upload; the video never leaves your machine.
+A single-page web app that turns any video file into live, frame-by-frame ASCII art right in your browser. No server, no install, no upload.
+
+Try it here today: https://djleamen.github.io/ascii-video/
 
 ## Run it
 
