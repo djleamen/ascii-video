@@ -4,6 +4,8 @@ A single-page web app that turns any video file into live, frame-by-frame ASCII 
 
 Try it here today: https://djleamen.github.io/ascii-video/
 
+![A colour video of a Mandelbrot zoom rendered as ASCII, 120 characters wide](docs/screenshot.jpg)
+
 ## Run it
 
 Just open `index.html` in a modern browser (Chrome, Edge, Firefox, Safari).
